@@ -1,0 +1,7 @@
+{
+  "PORT": { "required": true, "type": "port" },
+  "NODE_ENV": { "required": true, "enum": ["development", "staging", "production"] },
+  "API_BASE_URL": { "required": true, "type": "url" },
+  "ENABLE_METRICS": { "required": false, "type": "boolean" },
+  "SESSION_SECRET": { "required": true, "minLength": 16 }
+}

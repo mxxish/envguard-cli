@@ -1,0 +1,14 @@
+{
+  "name": "envguard-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency .env secret scanner, schema validator, safe env diff, SARIF exporter, and TypeScript code generator.",
+  "type": "module",
+  "bin": { "envguard": "./src/cli.mjs" },
+  "exports": "./src/index.mjs",
+  "engines": { "node": ">=18.0.0" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "scan": "node src/cli.mjs scan .env.example",
+    "validate": "node src/cli.mjs validate .env.example --schema examples/envguard.schema.json"
+  }
+}
